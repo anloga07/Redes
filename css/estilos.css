@@ -309,3 +309,28 @@
 .vista-agenda .panel {
   padding: 3rem 2rem;
 }
+
+/* --- Calculadora de subneting ---
+   Las cajas de resultado tienen altura propia: el listado de subredes y el
+   desglose del Modo Tutor se desplazan dentro de la caja en vez de estirar la
+   página y arrastrar las tres columnas. overscroll-behavior evita que, al
+   llegar al final, el scroll se propague al documento. */
+.vista-subneting .resultado-resumen,
+.vista-subneting .resultado-direcciones {
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+
+.vista-subneting .resultado-resumen {
+  max-height: clamp(12rem, 30vh, 24rem);
+}
+
+.vista-subneting .resultado-direcciones {
+  max-height: clamp(14rem, 34vh, 28rem);
+}
+
+.vista-subneting .result-box:focus-visible {
+  outline: 2px solid var(--red-accent);
+  outline-offset: 2px;
+}

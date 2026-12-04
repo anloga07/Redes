@@ -3,3 +3,6 @@
 .agents/
 skills-lock.json
 node_modules/
+
+# Notas personales del aula: no forman parte del sitio
+Mis_notas.txt

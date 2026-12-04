@@ -75,8 +75,15 @@ function escribirResultado(html) {
 function verClase(ip) {
   const elResult = document.getElementById("result");
   const elDirecciones = document.getElementById("direcciones");
-  if (elResult) elResult.replaceChildren();
-  if (elDirecciones) elDirecciones.replaceChildren();
+  // Cada cálculo empieza por arriba dentro de las cajas con scroll propio
+  if (elResult) {
+    elResult.replaceChildren();
+    elResult.scrollTop = 0;
+  }
+  if (elDirecciones) {
+    elDirecciones.replaceChildren();
+    elDirecciones.scrollTop = 0;
+  }
 
   function error(mensaje) {
     if (elResult) elResult.textContent = mensaje;
